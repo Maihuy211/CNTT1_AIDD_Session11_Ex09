@@ -1,0 +1,93 @@
+﻿
+> test
+> node --test
+
+TAP version 13
+# Subtest: đặt được một lịch hợp lệ
+ok 1 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 478.2921
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 2 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 19.6307
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 3 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 24.557
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 4 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 34.861
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 5 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 38.0229
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 6 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 15.5211
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 7 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 36.2809
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 8 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 6.3984
+  type: 'test'
+  ...
+# Subtest: hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt"
+ok 9 - hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt"
+  ---
+  duration_ms: 33.4071
+  type: 'test'
+  ...
+# Subtest: GET /api/bookings lọc đúng theo owner, có roomName và sắp xếp tăng dần theo ngày giờ
+ok 10 - GET /api/bookings lọc đúng theo owner, có roomName và sắp xếp tăng dần theo ngày giờ
+  ---
+  duration_ms: 534.0359
+  type: 'test'
+  ...
+# Subtest: POST /api/bookings từ chối số tuần lặp ngoài khoảng 2..12 hoặc không phải số nguyên
+ok 11 - POST /api/bookings từ chối số tuần lặp ngoài khoảng 2..12 hoặc không phải số nguyên
+  ---
+  duration_ms: 32.6714
+  type: 'test'
+  ...
+# Subtest: POST /api/bookings xử lý skipConflicts=true khi trùng một phần và trả 409 khi trùng toàn bộ tuần
+ok 12 - POST /api/bookings xử lý skipConflicts=true khi trùng một phần và trả 409 khi trùng toàn bộ tuần
+  ---
+  duration_ms: 41.3911
+  type: 'test'
+  ...
+# Subtest: hủy lịch hỗ trợ scope=following, chặn chuỗi đã qua, hỗ trợ POST không body và cập nhật GET /api/rooms?date
+ok 13 - hủy lịch hỗ trợ scope=following, chặn chuỗi đã qua, hỗ trợ POST không body và cập nhật GET /api/rooms?date
+  ---
+  duration_ms: 113.4272
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1205.1186
+
